@@ -27,17 +27,13 @@ print()
 num3 = random.randint(1, 100)
 print(num3)
 
-op1 = random.randint(0, 1)
 op2 = random.randint(0, 1)
 
-if op1 == 0:
-    rhs = num1 + num2
-if op1 == 1:
-    rhs = num1 - num2
 if op2 == 0:
-    rhs = rhs + num3
+    rhs = num1 + num2 + num3
 if op2 == 1:
-    rhs = rhs - num3
+    rhs = num1 - num2 - num3
+
 
 
 print('Can you tell me the missing operator\n')
@@ -45,7 +41,7 @@ print('Can you tell me the missing operator\n')
 qn = str(num1) + '__' + str(num2) + '__' + str(num3) + ' = ' + str(rhs) + '\n'
 answer = input(qn)
 
-if answer[0] == op_list[op1] and answer[1] == op_list[op2]:
+if answer == op_list[op2]:
     print('Good job')
 else:
     print('incorrect')
