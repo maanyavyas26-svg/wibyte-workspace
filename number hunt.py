@@ -72,8 +72,8 @@ guess_step = 0
 attempts = 0
 
 while not done:
-    guess = round((louw + high)/2)
-    answer = input('Is it'+ str(guess) + '? (y = yes, s = smaller than that, l = larger than that) \n')
+    guess = round((low + high)/2)
+    answer = input('Is it '+ str(guess) + '? (y = yes, s = smaller than that, l = larger than that) \n')
     attempts = attempts + 1
 
     if answer.lower() == 's':
