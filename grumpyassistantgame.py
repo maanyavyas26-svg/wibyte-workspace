@@ -20,9 +20,9 @@ if len(answer) == 7:
     count_u = answer.count('u')
 
     count_vowels = count_a+count_e+count_i+count_o+count_u
-    if counnt+vowels > 3:
+    if count_vowels > 3:
         print("You gave so many vowels...")
-    elif count_voewls < 3:
+    elif count_vowels < 3:
         print("That's less than three, pathetic.")
     else: 
         print("Exactly three vowels, good job...for now...")
