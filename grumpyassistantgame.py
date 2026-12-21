@@ -31,4 +31,29 @@ else:
     print("That didn't even have 8 letters")
 
 print() 
-sentence = input   
+sentence = input("Give me a sentence ending with 'wise assistant' (no questions)\n")
+if sentence.endswith('wise assistant'):
+    print("You forgot the punctuation, pathetic.")
+
+elif sentence.endswith('wise assistant.'):
+    len_first = sentence.find(' ')
+    if len_first < 5:
+        print("The first word is too short.")
+
+else:
+    print("Oh no, you will make the professor really furious now.")
+    
+print()
+print("Now pick your preffered appointment time for next week(A/B/C/D)")
+print("A= 7 in the morning", "B= in the afternoon","C= 36 minutes past midnight", "D = 20 minutes after sunset")
+appointment = input('Select your time slot (A/B/C/D)\n')
+
+if appointment == 'A':
+    print("bad timing, the professor will be asleep.")
+if appointment == 'B':
+    print("the professor might be doing work")
+if appointment == 'C':
+    print("the professor will be sleeping")
+if appointment == 'D':
+    print("The professor might be eating...")
+    
